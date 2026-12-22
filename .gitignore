@@ -1,0 +1,17 @@
+# Rust build outputs
+/target/
+
+# Standalone release binary (published via GitHub Releases)
+/IRCameraStudio.exe
+
+# Captured media / debug artifacts
+*.png
+*.mp4
+*.pdb
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
